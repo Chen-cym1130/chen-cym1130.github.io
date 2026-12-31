@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://chen-cym1130.github.io/sitemap.xml
